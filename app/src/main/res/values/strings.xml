@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">AkiliBox</string>
+    <string name="akilibox_firebase_test">AkiliBox Firebase Test</string>
+    <string name="akilibox_login">AkiliBox Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="create_an_account">Create an Account</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register">Register</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="question">Question</string>
+    <string name="answer">Answer</string>
+    <string name="save_card">Save Card</string>
+    <string name="add_new_deck">Add New Deck</string>
+    <string name="deck_title">Deck Title</string>
+    <string name="description_optional">Description (optional)</string>
+    <string name="save_deck">Save Deck</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="add_card">Add Card</string>
+    <string name="my_study_decks">My Study Decks</string>
+    <string name="next">Next ▶</string>
+    <string name="previous">◀ Previous</string>
+    <string name="tap_to_flip">Tap to Flip</string>
+    <string name="score_0">Score: 0</string>
+    <string name="i_got_it_wrong">I Got It Wrong ❌</string>
+    <string name="i_got_it_right">I Got It Right ✅</string>
+    <string name="show_answer">Show Answer</string>
+    <string name="tap_show_answer_to_reveal">Tap \'Show Answer\' to reveal</string>
+    <string name="question_text_here">Question text here</string>
+    <string name="question_1_of_x">Question 1 of X</string>
+    <string name="deck_name">Deck Name</string>
+    <string name="no_cards_available">No cards available.</string>
+    <string name="error_loading_cards">Error loading cards: %1$s</string>
+    <string name="quiz_completed">Quiz Completed!</string>
+    <string name="question_progress">Question %1$d of %2$d</string>
+    <string name="score_text">Score: %1$d</string>
+    <string name="quiz_result">Your score: %1$d / %2$d</string>
+    <string name="no_cards_found">No cards found in this deck</string>
+    <string name="open">Open</string>
+    <string name="create">Create</string>
+    <string name="begin">Begin</string>
+    <string name="flashcards">Flashcards</string>
+    <string name="review">Review</string>
+    <string name="welcome_to_akilibox">🎓Welcome to AkiliBox</string>
+    <string name="sample_deck_title">Sample Deck Title</string>
+    <string name="short_description_about_this_deck_for_learning_purposes">Short description about this deck for learning purposes.</string>
+    <string name="view_flashcards">View Flashcards</string>
+    <string name="cards_0">Cards: 0</string>
+    <string name="deck_description_goes_here">Deck description goes here…</string>
+    <string name="a_short_description_about_this_deck">A short description about this deck.</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="loading_cards">Loading cards…</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="deck_description">Deck Description</string>
+    <string name="edit_deck">Edit Deck</string>
+    <string name="enter_answer">Enter answer</string>
+    <string name="enter_question">Enter question</string>
+    <string name="edit_flashcard">Edit Flashcard</string>
+    <string name="save">Save</string>
+    <string name="delete_deck">Delete Deck</string>
+    <string name="deck_options">Deck Options</string>
+    <string name="login_with_google">Login with Google</string>
+    <string name="register_with_google">Register with Google</string>
+    <string name="ic_deck_desc">Deck Icon</string>
+    <string name="ic_add_deck_desc">Add Deck Icon</string>
+    <string name="ic_quiz_desc">Quiz Icon</string>
+    <string name="ic_flashcard_desc">Flashcard Icon</string>
+    <string name="default_web_client_id">YOUR_CLIENT_ID_HERE</string>
+
+
+
+
+</resources>

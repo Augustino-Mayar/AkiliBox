@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <EditText
+        android:id="@+id/editQuestion"
+        android:autofillHints=""
+        android:hint="@string/question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:inputType="textMultiLine"
+        android:lines="3"
+        android:scrollHorizontally="false"
+        android:scrollbars="vertical"
+        android:minWidth="250dp"/>
+
+    <EditText
+        android:id="@+id/editAnswer"
+        android:autofillHints=""
+        android:hint="@string/answer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:inputType="textMultiLine"
+        android:lines="3"
+        android:scrollHorizontally="false"
+        android:scrollbars="vertical"
+        android:minWidth="250dp"/>
+
+    <Button
+        android:id="@+id/btnSaveCard"
+        android:text="@string/save_card"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="150dp"/>
+</LinearLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Required for Firebase Authentication and Firestore -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AkiliBox"
+        tools:targetApi="31">
+
+        <!-- Login Activity (start screen) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Register Activity -->
+        <activity android:name=".RegisterActivity" />
+
+        <!-- Main / Dashboard Activity -->
+        <activity android:name=".MainActivity" />
+
+        <!-- Deck List Activity -->
+        <activity android:name=".DeckListActivity" />
+
+        <!-- Add Deck Activity -->
+        <activity android:name=".AddDeckActivity" />
+
+        <activity android:name=".AddCardActivity" />
+
+        <!-- Flashcards Activity -->
+        <activity android:name=".FlashcardActivity" />
+
+        <!-- Quiz Activity -->
+        <activity android:name=".QuizActivity" />
+
+        <activity android:name=".DeckDetailsActivity" />
+        <activity android:name=".EditCardActivity" />
+        <activity android:name=".EditDeckActivity" />
+
+
+
+    </application>
+
+</manifest>

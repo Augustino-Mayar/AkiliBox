@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "697248365309",
+    "project_id": "akilibox",
+    "storage_bucket": "akilibox.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697248365309:android:c7ccb0cdd6bd48f50d1c94",
+        "android_client_info": {
+          "package_name": "com.example.akilibox"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697248365309-864qetgkbv5r15u48p0dqed4hrcs2q4h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.akilibox",
+            "certificate_hash": "7ae44969795ee816aed9446adf1efc643cd6d40f"
+          }
+        },
+        {
+          "client_id": "697248365309-hsnjjkh2skkd7qmqvmu9p5jcltun32m7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDu4Pv3Dr0eNP_bU0-9lKjQUpd4eZdqf4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697248365309-hsnjjkh2skkd7qmqvmu9p5jcltun32m7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
